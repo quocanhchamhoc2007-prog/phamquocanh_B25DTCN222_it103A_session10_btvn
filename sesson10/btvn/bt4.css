@@ -1,0 +1,86 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+header {
+     background: #1f1f1f;
+    color: #fff;
+    padding: 15px 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.Gou {
+    color: white;
+}
+a {
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+}
+a:hover {
+    background-color: antiquewhite;
+    color: black;
+    padding: 20px;
+}
+#Tong_1{
+    background-color:#e0d5c1 ;
+}
+.Hed {
+    text-align: center;
+}
+.Conten {
+     display: flex;
+            gap: 25px;
+            justify-content: center;
+            align-items: center;
+            padding: 10px;
+            background-color: aliceblue;
+            border-radius: 15px;
+            border: 2px solid ;
+           margin: 50px;
+}
+img {
+  border-radius: 10px;
+}
+.item {
+     display: flex;
+            flex-direction: column;
+            align-items: center;
+}
+.item P {
+    text-align: center;
+}
+.Yl {
+    color: rgb(154, 154, 23);
+}
+h1 {
+    text-align: center;
+}
+
+.Conten2 {
+    display: flex;
+            gap: 25px;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            padding: 10px;
+           margin: 20px;
+           
+}
+.Bq ,.Xh , .Ht {
+    background-color: white;
+    padding: 5px;
+    border-radius: 5px;
+    margin: 10px;
+    width: 70%;
+
+}
+Footer {
+    background-color: black;
+    color: aliceblue;
+    text-align: center;
+    padding: 20px;
+    margin: 0 auto;
+}

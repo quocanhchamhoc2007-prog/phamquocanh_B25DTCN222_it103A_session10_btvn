@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nhà Hàng La Belle Époque</title>
+    <style>
+        /* Reset CSS cơ bản */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+        }
+
+        /* Header với Flexbox */
+        .header {
+            background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), 
+                        url('https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=1200') center/cover;
+            height: 400px;
+            color: white;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 20px;
+        }
+
+        .header h1 {
+            font-size: 3em;
+            margin-bottom: 10px;
+        }
+
+        .header p {
+            font-size: 1.2em;
+        }
+
+        /* Container chính */
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+
+        /* Menu cards sử dụng Flexbox */
+        .menu-section {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            justify-content: center;
+            margin-bottom: 40px;
+        }
+
+        .menu-card {
+            background: white;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            width: 280px;
+            transition: transform 0.3s;
+        }
+
+        .menu-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .menu-card img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+        }
+
+        .menu-card-content {
+            padding: 20px;
+        }
+
+        .menu-card h3 {
+            color: #c41e3a;
+            margin-bottom: 10px;
+        }
+
+        .menu-card p {
+            color: #666;
+            font-size: 0.9em;
+        }
+
+        .booking-section {
+            background: #c41e3a;
+            color: white;
+            padding: 60px 20px;
+        }
+
+        .booking-section h2 {
+            text-align: center;
+            font-size: 2em;
+            margin-bottom: 30px;
+        }
+
+        .booking-form {
+            max-width: 800px;
+            margin: 0 auto;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+            justify-content: center;
+        }
+
+        .form-group {
+            flex: 1 1 200px;
+        }
+
+        .form-group input,
+        .form-group select {
+            width: 100%;
+            padding: 12px;
+            border: none;
+            border-radius: 5px;
+            font-size: 1em;
+        }
+
+        .btn-submit {
+            background: white;
+            color: #c41e3a;
+            padding: 12px 40px;
+            border: none;
+            border-radius: 25px;
+            font-size: 1em;
+            font-weight: bold;
+            cursor: pointer;
+            transition: background 0.3s;
+        }
+
+        .btn-submit:hover {
+            background: #f0f0f0;
+        }
+
+        .footer {
+            background: #2c2c2c;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+    </style>
+</head>
+<body>
+  
+    <header class="header">
+        <h1>Đặt Bàn Tại La Belle Époque</h1>
+        <p>Trải nghiệm không gian Fine Dining sang trọng và dịch vụ hoàn hảo</p>
+    </header>
+
+    <div class="container">
+        <div class="menu-section">
+            <div class="menu-card">
+                <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=400" alt="Không gian chính">
+                <div class="menu-card-content">
+                    <h3>Không Gian Chính</h3>
+                    <p>Sang trọng với đầy đủng tiện nghi</p>
+                </div>
+            </div>
+
+            <div class="menu-card">
+                <img src="https://images.unsplash.com/photo-1559339352-11d035aa65de?w=400" alt="Bàn tiệc">
+                <div class="menu-card-content">
+                    <h3>Bàn Tiệc Tỉnh Tế</h3>
+                    <p>Lý tưởng cho các sự kiện riêng tư</p>
+                </div>
+            </div>
+
+            <div class="menu-card">
+                <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=400" alt="Món ăn">
+                <div class="menu-card-content">
+                    <h3>Món Ăn Ngon Thuật</h3>
+                    <p>Phong cách cao cấp từ đầu bếp</p>
+                </div>
+            </div>
+
+            <div class="menu-card">
+                <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=400" alt="Món chính">
+                <div class="menu-card-content">
+                    <h3>Món Chính Cao Cấp</h3>
+                    <p>Nguyên liệu tươi ngon và sang trọng</p>
+                </div>
+            </div>
+
+            <div class="menu-card">
+                <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=400" alt="Bàn ăn">
+                <div class="menu-card-content">
+                    <h3>Bàn Ăn Lãng Mạn</h3>
+                    <p>Ấm, tươi và không khí lãng mạn</p>
+                </div>
+            </div>
+
+            <div class="menu-card">
+                <img src="https://images.unsplash.com/photo-1550966871-3ed3cdb5ed0c?w=400" alt="Buffet">
+                <div class="menu-card-content">
+                    <h3>Bàn Nổi Ưại Đãi</h3>
+                    <p>Xuất sắc cho mọi nhóm khách</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <section class="booking-section">
+        <h2>Đặt Bàn Ngay Hôm Nay</h2>
+        <form class="booking-form">
+            <div class="form-group">
+                <input type="text" placeholder="Họ và Tên" required>
+            </div>
+            <div class="form-group">
+                <input type="tel" placeholder="Số điện thoại" required>
+            </div>
+            <div class="form-group">
+                <input type="email" placeholder="Email" required>
+            </div>
+            <div class="form-group">
+                <input type="date" required>
+            </div>
+            <div class="form-group">
+                <input type="time" required>
+            </div>
+            <div class="form-group">
+                <select required>
+                    <option value="">Số lượng khách</option>
+                    <option value="2">2 người</option>
+                    <option value="4">4 người</option>
+                    <option value="6">6 người</option>
+                    <option value="8">8+ người</option>
+                </select>
+            </div>
+            <button type="submit" class="btn-submit">Gửi Yêu Cầu Đặt Bàn</button>
+        </form>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>&copy; 2025 La Belle Époque - Fine Dining Restaurant. All rights reserved.</p>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./lythuyet.css">
+</head>
+<Style>
+    #content {
+        border: 3px solid;
+        background-color: rgb(243, 249, 247);
+        display: flex;
+        flex-direction:row;
+        justify-content:space-around;
+        align-items:flex-end;
+        flex-wrap:wrap;
+        gap: 15px;
+    }
+    .iem_1 {
+        flex-grow: 1;
+    }
+    .iem_2 , .iem_3 {
+        flex-grow: 1;
+        order: -1;
+    }
+</Style>
+<body>
+   <main id="content">
+    <Div class="iem_1" style="width: 60%; height: 100px; background-color: rgb(238, 42, 42);">con1</Div>
+    <Div  class="iem_2" style="width: 60%; height:100px; background-color: rgb(8, 30, 228);"">con2</Div>
+    <Div  class="iem_3" style="width: 60%; height: 100px; background-color: rgb(17, 243, 92);"">con3</Div>
+   </main>
+</body>
+</html>

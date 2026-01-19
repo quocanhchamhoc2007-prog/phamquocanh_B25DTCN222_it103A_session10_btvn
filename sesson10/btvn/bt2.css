@@ -1,0 +1,19 @@
+  .content {
+            display: flex;
+            gap: 25px;
+            justify-content: center;
+            align-items: center;
+            background-color: rgb(152, 176, 196);
+            flex-wrap: wrap;
+            border-radius: 15px;
+            border: 2px solid;
+        }
+        img {
+            border-radius: 15px;
+
+        }
+        .itme_1 {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
